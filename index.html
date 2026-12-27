@@ -1,25 +1,45 @@
 <!doctype html>
-<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Небосвод · Погода для Android — Mind Collaboration</title>
-<meta name="description" content="Прогнозы для нескольких городов, погодные будильники и виджеты. Справка по приложению Небосвод.">
-<link rel="stylesheet" href="style.css">
-<header><a href="./">Mind Collaboration</a><a href="#help">Поддержка ↗</a></header>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИП Mind Collaboration · Разработка программного обеспечения</title>
+<meta name="description" content="ИП Mind Collaboration, Казахстан. Разработка и поддержка мобильных приложений для Android. Контакты разработчика.">
+<script>
+function oldLink(){
+ if (['#help','#guide'].includes(location.hash)) location.replace('./nebosvod/'+location.hash);
+}
+oldLink();
+addEventListener('hashchange',oldLink);
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f1;color:#132831;font:17px/1.55 system-ui,sans-serif}
+main,header,footer{width:min(1100px,88%);margin:auto}
+header,footer,nav a{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{padding:25px 0;font-size:15px}
+header{border-bottom:1px solid #bdcac7}
+svg{width:56px;height:38px}
+section{padding:clamp(48px,8vw,105px) 0}
+small{font-size:14px;letter-spacing:.05em;color:#176557;font-weight:600}
+h1{font:600 clamp(35px,12vw,120px)/.98 system-ui,sans-serif;letter-spacing:-.065em;margin:22px 0 32px}
+p{font-size:clamp(19px,2.4vw,28px);max-width:690px;line-height:1.4;margin:0}
+a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
+a:hover,a:focus-visible{color:#006c5a;text-decoration:underline}
+nav a{padding:23px 0;border-block:1px solid #bdcac7;font-size:21px;font-weight:550}
+footer{color:#435b60;padding-bottom:50px}
+footer a{color:#006652}
+</style>
+</head>
+<body>
+<header><svg aria-hidden="true" viewBox="0 0 60 40" fill="none" stroke-width="6"><path d="M4 36V6L18 23 32 6V36" stroke="#132831"/><path d="M57 8A16 16 0 1 0 57 32" stroke="#128974"/></svg><span>Казахстан</span></header>
 <main>
-<section class="hero"><div class="tag">ANDROID 8+　 /　 23 ЯЗЫКА</div>
-<h1>Небосвод</h1>
-<p>Погода для ваших городов. Сравнивайте прогнозы и узнавайте, какие модели точнее именно там, где вы живёте.</p>
-<a class="pill" href="#guide">Как пользоваться ↓</a></section>
-<section id="guide"><h2>С чего начать</h2>
-<div class="grid">
-<article><b>01　 /　 Города</b><h3>Сравните два места</h3>Нажмите название города и найдите нужное место. Добавьте его в избранное звёздочкой. В сравнении доступны прогноз и история погоды.</article>
-<article><b>02　 /　 Точность</b><h3>Выберите модели</h3>В настройках откройте «Источники прогноза». Когда накопится достаточно проверок, адаптивный прогноз увеличит вес более точных моделей. Его можно отключить.</article>
-<article><b>03　 /　 Уведомления</b><h3>Поймайте тёплые выходные</h3>В разделе «Будильник» выберите готовый сценарий или задайте свои условия. Разрешите приложению отправлять уведомления.</article></div></section>
-<section id="help"><h2>Помощь</h2>
-<details open><summary>Как установить виджеты для нескольких городов?</summary><p>Удерживайте свободное место на рабочем столе Android. Откройте «Виджеты» → «Небосвод». Выберите размер 2×1, 4×1 или 4×2, укажите город и сохраните. Повторите для следующего города. Фон, цвет и размер текста настраиваются отдельно.</p></details>
-<details><summary>Что делать, если прогноз устарел?</summary><p>Проверьте подключение к интернету и один раз нажмите круглую стрелку на виджете. Если автоматические обновления задерживаются, проверьте ограничения фоновой работы в настройках Android.</p></details>
-<details><summary>Как отключить аналитику?</summary><p>Откройте настройки приложения, выключите Google Firebase и перезапустите приложение. <a href="privacy.html">Подробнее об обработке данных</a>.</p></details>
-<details><summary>Что изменилось в версии 2.4.2?</summary><p>Ручное обновление виджета запускается сразу после нажатия. Повторное нажатие во время загрузки не прерывает запрос. В версии 2.4.1 добавлены три размера и исправлены пропорции виджетов.</p></details>
-<h3>Связаться с разработчиком</h3><p>Укажите модель телефона, версию Android и что произошло. Не прикладывайте документы, пароли или точные координаты.</p>
-<a href="mailto:mind.collaboration.app@gmail.com">mind.collaboration.app@gmail.com</a></section>
+<section>
+<small>Индивидуальный предприниматель</small>
+<h1 lang="en">Mind<br>Collaboration</h1>
+<p>Разрабатываем и поддерживаем мобильные приложения для Android. Работаем в Темиртау, Казахстан.</p>
+</section>
+<nav aria-label="Проекты"><a href="./nebosvod/"><small>Приложения</small><span>Небосвод ↗</span></a></nav>
 </main>
-<footer>© Mind Collaboration <a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия и источники</a></footer></html>
+<footer><span>© ИП Mind Collaboration</span><a href="mailto:mind.collaboration.app@gmail.com">mind.collaboration.app@gmail.com</a></footer>
+</body></html>
